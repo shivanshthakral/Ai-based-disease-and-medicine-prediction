@@ -1,0 +1,38 @@
+{
+  "Influenza": [
+    {
+      "name": "Oseltamivir",
+      "dosage": "75mg",
+      "frequency": "Twice daily for 5 days",
+      "warning": "Avoid in severe renal impairment unless dose-adjusted"
+    },
+    {
+      "name": "Paracetamol",
+      "dosage": "500mg",
+      "frequency": "Every 6 hours as needed",
+      "warning": "Avoid combining with other acetaminophen medications"
+    },
+    {
+      "name": "Ibuprofen",
+      "dosage": "400mg",
+      "frequency": "Every 8 hours",
+      "warning": "Avoid if gastric ulcer or kidney issues"
+    }
+  ],
+
+  "Common Cold": [
+    {
+      "name": "Paracetamol",
+      "dosage": "500mg",
+      "frequency": "Every 6 hours"
+    }
+  ],
+
+  "COVID-19": [
+    {
+      "name": "Paracetamol",
+      "dosage": "500mg",
+      "frequency": "Every 6 hours"
+    }
+  ]
+}
